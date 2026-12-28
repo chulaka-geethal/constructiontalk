@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CONSTRUCTION TALK - Learn, Share, Grow. Quantity surveying and construction knowledge.">
+  <title>CONSTRUCTION TALK | Learn, Share, Grow</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #263449; line-height: 1.6; }
+    header { background: #102b50; color: white; padding: 20px 7%; }
+    .brand { font-size: 25px; font-weight: bold; letter-spacing: 1px; }
+    .brand span { color: #f5c542; }
+    .tagline { color: #f5c542; font-size: 13px; letter-spacing: 3px; }
+    nav { background: #173b65; padding: 14px 7%; display: flex; flex-wrap: wrap; gap: 22px; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #f5c542; }
+    .hero { background: linear-gradient(120deg,#102b50,#24527e); color: white; padding: 100px 8%; }
+    .hero h1 { font-size: clamp(32px,5vw,55px); max-width: 750px; line-height: 1.2; }
+    .hero h1 span { color: #f5c542; }
+    .hero p { max-width: 650px; margin: 22px 0; font-size: 18px; color: #e3eaf2; }
+    .btn { display: inline-block; background: #f5c542; color: #102b50; padding: 13px 24px; text-decoration: none; font-weight: bold; border-radius: 4px; }
+    section { padding: 65px 8%; }
+    .section-title { color: #102b50; font-size: 30px; margin-bottom: 12px; }
+    .intro { max-width: 750px; color: #617084; margin-bottom: 30px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 20px; }
+    .card { padding: 25px; border: 1px solid #e0e6ed; border-radius: 8px; background: white; }
+    .card h3 { color: #173b65; margin-bottom: 10px; }
+    .card p { color: #667487; font-size: 14px; }
+    .number { color: #d4a91d; font-size: 30px; font-weight: bold; }
+    .highlight { background: #f2f5f9; }
+    .contact { background: #102b50; color: white; }
+    .contact h2 { color: white; }
+    footer { background: #091d35; color: #bdc9d7; text-align: center; padding: 25px; font-size: 13px; }
+    @media(max-width:600px) {
+      header, nav { padding-left: 5%; padding-right: 5%; }
+      nav { gap: 14px; }
+      .hero { padding: 65px 6%; }
+      section { padding: 45px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">CONSTRUCTION <span>TALK</span></div>
+  <div class="tagline">LEARN · SHARE · GROW</div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#knowledge">QS Knowledge</a>
+  <a href="#cost">Cost & Estimation</a>
+  <a href="#projects">Projects</a>
+  <a href="#resources">Resources</a>
+  <a href="#contact">Contact</a>
+</nav>
+<div style="background:#f2f5f9;padding:20px;text-align:center;">
+  <form action="https://www.google.com/search" method="GET" target="_blank">
+    <input
+      type="search"
+      name="q"
+      placeholder="Search Google for construction knowledge..."
+      required
+      style="width:65%;max-width:500px;padding:14px;border:1px solid #ccc;border-radius:5px;font-size:15px;"
+    >
+    <button
+      type="submit"
+      style="padding:14px 24px;background:#f5c542;color:#102b50;border:0;border-radius:5px;font-weight:bold;cursor:pointer;"
+    >
+      Google Search
+    </button>
+  </form>
+</div>
+
+
+<main>
+  <section class="hero" id="home">
+    <h1>BUILD YOUR KNOWLEDGE.<br><span>BUILD YOUR FUTURE.</span></h1>
+    <p>Your knowledge platform for Quantity Surveying, construction technology, cost estimation and professional development.</p>
+    <a class="btn" href="#knowledge">EXPLORE KNOWLEDGE</a>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">Welcome to CONSTRUCTION TALK</h2>
+    <p class="intro">Learn, Share, Grow. We aim to make construction and quantity surveying knowledge accessible to students, professionals and the wider construction industry.</p>
+    <div class="cards">
+      <article class="card"><div class="number">01</div><h3>Learn</h3><p>Develop practical construction and quantity surveying knowledge.</p></article>
+      <article class="card"><div class="number">02</div><h3>Share</h3><p>Exchange ideas, experience and professional knowledge.</p></article>
+      <article class="card"><div class="number">03</div><h3>Grow</h3><p>Build your skills and develop your professional career.</p></article>
+    </div>
+  </section>
+
+  <section class="highlight" id="knowledge">
+    <h2 class="section-title">Quantity Surveying Knowledge</h2>
+    <p class="intro">Explore essential topics for Quantity Surveyors and construction professionals.</p>
+    <div class="cards">
+      <article class="card"><h3>Measurement & BOQ</h3><p>Quantity take-off, measurement rules, descriptions and Bills of Quantities.</p></article>
+      <article class="card"><h3>Construction Technology</h3><p>Building methods, materials, structural and architectural construction.</p></article>
+      <article class="card"><h3>Contracts & Procurement</h3><p>Contract administration, tendering and procurement principles.</p></article>
+      <article class="card"><h3>Professional Development</h3><p>Career guidance, software skills and industry knowledge.</p></article>
+    </div>
+  </section>
+
+  <section id="cost">
+    <h2 class="section-title">Cost & Estimation</h2>
+    <p class="intro">Understand construction pricing, cost planning and material breakdowns.</p>
+    <div class="cards">
+      <article class="card"><h3>Construction Costing</h3><p>Build up rates and understand construction costs.</p></article>
+      <article class="card"><h3>Material Breakdown</h3><p>Explore materials, labour, plant and resource calculations.</p></article>
+      <article class="card"><h3>Sri Lanka BSR</h3><p>Learn about Sri Lankan building schedule rates and estimating.</p></article>
+    </div>
+  </section>
+
+  <section class="highlight" id="projects">
+    <h2 class="section-title">Project Insights</h2>
+    <p class="intro">Explore civil, structural, architectural, MEP and landscaping construction projects.</p>
+  </section>
+
+  <section id="resources">
+    <h2 class="section-title">Resources & Downloads</h2>
+    <p class="intro">A future library of useful QS templates, Excel workbooks, measurement references and construction documents.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>Have a question, suggestion or professional enquiry?</p>
+    <p style="margin-top:18px">CONSTRUCTION TALK – Learn · Share · Grow</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 CONSTRUCTION TALK. All rights reserved.
+  <br>Learn · Share · Grow
+</footer>
+
+</body>
+</html>
